@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Marketing Content Engine</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>AI Marketing Content Engine</h1>
+      <p>Generate blogs, captions, SEO content, newsletters, and AI images.</p>
+    </header>
+
+    <section class="form-card">
+      <label>Campaign Idea</label>
+      <input id="idea" type="text" placeholder="Example: Eco-friendly sneakers" />
+
+      <label>Brand Tone</label>
+      <input id="brandTone" type="text" placeholder="Example: Modern, friendly, premium" />
+
+      <label>Target Audience</label>
+      <input id="targetAudience" type="text" placeholder="Example: College students" />
+
+      <button onclick="generateCampaign()">Generate Campaign</button>
+
+      <p id="status"></p>
+    </section>
+
+    <section id="result" class="result hidden">
+      <h2>Generated Campaign</h2>
+
+      <div class="content-card">
+        <h3>Blog Post</h3>
+        <p id="blogPost"></p>
+      </div>
+
+      <div class="content-card">
+        <h3>Tweets</h3>
+        <ul id="tweets"></ul>
+      </div>
+
+      <div class="content-card">
+        <h3>Instagram Caption</h3>
+        <p id="instagramCaption"></p>
+      </div>
+
+      <div class="content-card">
+        <h3>Newsletter</h3>
+        <p id="newsletter"></p>
+      </div>
+
+      <div class="content-card">
+        <h3>SEO</h3>
+        <p><strong>Title:</strong> <span id="seoTitle"></span></p>
+        <p><strong>Description:</strong> <span id="seoDescription"></span></p>
+        <p><strong>Keywords:</strong> <span id="seoKeywords"></span></p>
+      </div>
+
+      <div class="content-card">
+        <h3>AI Generated Images</h3>
+        <div id="images" class="image-grid"></div>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
